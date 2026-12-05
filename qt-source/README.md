@@ -4,7 +4,7 @@ FabHopper uses Qt and Qt for Python (PySide6 and shiboken6) under the GNU Lesser
 
 | Folder | Archives | Shipped with |
 |---|---|---|
-| [6.12.1](6.12.1) | qtbase, qtsvg and qtimageformats 6.12.1, and pyside-setup 6.12.1 (PySide6 and shiboken6) | FabHopper 1.0.0 |
+| [6.12.1](6.12.1) | qtbase, qtsvg and qtimageformats 6.12.1, and pyside-setup 6.12.1 (PySide6 and shiboken6) | FabHopper 1.0.0 and 1.0.1 |
 
 The same source is also on The Qt Company's download site: [Qt](https://download.qt.io/official_releases/qt/) and [Qt for Python](https://download.qt.io/official_releases/QtForPython/).
 
